@@ -1,10 +1,8 @@
 # Analizador Corpus OSTA
-## Repository of tools used in the processing of the paleographical transcriptions
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18912253.svg)](https://doi.org/10.5281/zenodo.18912253)
 
 ### **Version 3.0** of the Analizador Corpus OSTA is available [here](https://github.com/hispanicseminary/analizador_corpus_OSTA/releases/tag/v3.0)
 
-### Analizador Corpus OSTA (v3.0)
 The Analizador Corpus OSTA is a textual analysis tool for processing the paleographic transcriptions used in the creation of the [Old Spanish Textual Archive](https://osta.oldspanishtextualarchive.org/).
 
 It integrates the [FreeLing](https://nlp.lsi.upc.edu/freeling/node/1) libraries (Carreras, Chao et al. 2004; Padró 2011, 2012) and combines them with a series of routines so that, starting from the plain text of the paleographic transcriptions from the [Hispanic Seminary of Medieval Studies](https://hispanicseminary.org/) (HSMS), it is possible to obtain a text in XML format with all linguistic information incorporated, while also preserving all the structural characteristics of the work to facilitate its reading and subsequent presentation in search results.
