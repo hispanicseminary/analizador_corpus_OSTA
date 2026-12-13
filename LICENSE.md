@@ -1,24 +1,7 @@
-################################################################################
-
-El *Analizador Corpus OSTA* es una herramienta de análisis textual desarrollada por F. Javier Pueyo Mena y Francisco Gago Jover para el procesamiento de las transcripciones paleográficas utilizadas en la elaboración del [*Old Spanish Textual Archive*](http://osta.oldspanishtextualarchive.org/).
-
-Integra las librerías de [*FreeLing*](https://nlp.lsi.upc.edu/freeling/node/1) (Carreras, Chao et al. [2004](http://nlp.lsi.upc.edu/publications/papers/carreras04.pdf); Padró [2011](http://nlp.lsi.upc.edu/publications/papers/padro11.pdf), [2012](http://nlp.lsi.upc.edu/publications/papers/padro12.pdf)) y las combina con una serie de rutinas para que, a partir del texto plano de las [transcripciones paleográficas del HSMS](https://github.com/hispanicseminary/OSTA/tree/main/transcriptions), sea posible obtener un texto en formato XML con toda la información lingüística incorporada, manteniendo también todas las características estructurales de la obra para facilitar su lectura y su posterior presentación en los resultados de las consultas.
-
-Sánchez Marco ([2010](https://aclanthology.org/L10-1368/), [2011](https://nlp.lsi.upc.edu/papers/sanchezmarco11.pdf), [2012](https://repositori.upf.edu/items/b01d1597-8d27-4cf2-bfbf-ac79a6951f8f?locale=en)) realizó una primera adaptación de *FreeLing* al español medieval, utilizando parte de las transcripciones semi-paleográficas del HSMS para conformar su *golden corpus*, entrenar el programa, y crear y modificar los recursos y las reglas en los ámbitos arriba señalados. Por nuestra parte, hemos mejorado y ampliado considerablemente los recursos lingüísticos de *FreeLing*, en particular el diccionario, que ahora solo contiene formas medievales (más de 275.000), y las reglas de afijación, cuya sección de análisis de clíticos ha sido expandida.
-
 **########## LICENSE ##########**
+- [FreeLing](https://nlp.lsi.upc.edu/freeling/node/1) is licensed under the [GNU Affero General Public License](http://www.gnu.org/licenses/agpl). Under the GNU Affero GPL, you are free to use, modify, and distribute the software, provided that any derivative works or networked/web services utilizing FreeLing also make their source code available under the same license. Certain dictionaries, grammars, and external modules bundled with FreeLing originate from third-party projects and are subject to their own licenses (such as the Lesser General Public License for Linguistic Resources (LGPLLR)). You can check the COPYING file and the LICENSES folder in the [FreeLing GitHub repository](https://github.com/TALP-UPC/FreeLing) for module-specific terms.
+- [Perl5](https://dev.perl.org) is Copyright © 1993 and later, by Larry Wall and others. It is free software; you can redistribute it and/or modify it under the terms of either: a) the [GNU General Public License](https://dev.perl.org/licenses/gpl1.html) as published by the [Free Software Foundation](http://www.fsf.org/); either [version 1](https://dev.perl.org/licenses/gpl1.html), or (at your option) any [later version](http://www.fsf.org/licenses/licenses.html#GNUGPL), or b) the "[Artistic License](https://dev.perl.org/licenses/artistic.html)".
+- [Node.js](https://nodejs.org/en): is released under the [MIT license](https://opensource.org/license/mit), and bundles other liberally licensed OSS components. [Download](https://raw.github.com/joyent/node/v0.9.8/LICENSE) the license.
 
-Copyright (C) 2026  F Javier Pueyo Mena and Francisco Gago Jover
 
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU Affero General Public License as
-published by the Free Software Foundation, either version 3 of the
-License, or (at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU Affero General Public License for more details.
-
-You should have received a copy of the GNU Affero General Public License
-along with this program.  If not, see <https://www.gnu.org/licenses/>.
+- The Analizador Corpus OSTA is Copyright © 2026 by F Javier Pueyo Mena, Francisco Gago Jover, and José Manuel Fradejas Rueda. This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License as published by the Free Software Foundation, either version 3 of the License or (at your option) any later version. This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the [GNU Affero General Public License](http://www.gnu.org/licenses/agpl) for more details.
