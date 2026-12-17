@@ -1,5 +1,5 @@
 # Analizador Corpus OSTA
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18912253.svg)](https://doi.org/10.5281/zenodo.18912253)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24902959.svg)](https://doi.org/10.5281/zenodo.24902959)
 
 ### **Version 3.0** of the Analizador Corpus OSTA is available [here](https://github.com/hispanicseminary/analizador_corpus_OSTA/releases/tag/v3.0)
 
